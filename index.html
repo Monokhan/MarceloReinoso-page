@@ -1,180 +1,208 @@
-<!DOCTYPE HTML>
-<html>
+<!DOCTYPE html>
+<html lang="es-CL">
 <head>
-    <title>Portafolio Marcelo Reinoso</title>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- Enlace a Bootstrap CSS para diseño responsive -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
-    <link rel="stylesheet" href="assets/css/main.css" /> <!-- Tus estilos personalizados -->
+<meta charset="utf-8">
+<title>Marcelo Reinoso, ciencia de datos para minería e infraestructura</title>
+<meta name="claude:search" content="Portafolio personal de Marcelo Reinoso, científico de datos e ingeniero de ejecución en minas. La portada dibuja en 3D 126 sondajes con su ley de cobre y permite mover la ley de corte. Muestra aplicaciones, análisis de datos, trayectoria en forma de columna estratigráfica y contacto.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Científico de datos e ingeniero de ejecución en minas. Modelos, pipelines y aplicaciones para minería, infraestructura vial y contratos.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Marcelo Reinoso, científico de datos formado bajo tierra">
+<meta property="og:description" content="Modelos, pipelines y aplicaciones para minería, infraestructura vial y contratos.">
+<meta property="og:url" content="https://monokhan.github.io/MarceloReinoso-page/">
+<meta property="og:image" content="https://monokhan.github.io/MarceloReinoso-page/assets/img/portada.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ddd3d6">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/sitio.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Marcelo Reinoso","jobTitle":"Científico de datos e ingeniero de ejecución en minas","url":"https://monokhan.github.io/MarceloReinoso-page/","email":"mailto:mizaias21@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Santiago","addressCountry":"CL"},"alumniOf":["Universidad de Atacama","Pontificia Universidad Católica de Chile"],"sameAs":["https://github.com/Monokhan","https://www.linkedin.com/in/marcelo-reinoso/","https://www.kaggle.com/marceloizaias"]}
+</script>
 </head>
-<body class="is-preload">
+<body>
+<a class="saltar" href="#proyectos">Ir a los proyectos</a>
 
-<!-- Header -->
-<header id="header">
-    <div class="inner">
-        <a href="#" class="image avatar"><img src="images/foto nombre.png"  width="800" alt="" /></a>
-        <h1><strong>Hola! soy Marcelo Reinoso,<br />Ingeniero en minas, Metalurgista y Analista de datos <br />
-                  <a href="https://drive.google.com/file/d/1R0DgddusHVQUowLmePsp1hWH4-xSW7EH/view?usp=drive_link"> Descarga aqui mi CV</a>.</strong></h1>
+<header class="portada">
+  <nav class="menu" aria-label="Principal">
+    <a class="marca" href="#inicio">Marcelo Reinoso</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#analisis">Análisis</a>
+    <a href="#trayectoria">Trayectoria</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <div class="portada-cuerpo" id="inicio">
+    <div class="presentacion">
+      <h1>Científico de datos formado bajo tierra</h1>
+      <p>Soy Marcelo Reinoso, ingeniero de ejecución en minas y metalurgista. Construyo modelos, pipelines y aplicaciones para operaciones que no se detienen: minas, carreteras y contratos.</p>
+      <p class="acciones"><a class="boton" href="#proyectos">Ver proyectos</a> <a href="#contacto">Escribirme</a></p>
     </div>
+
+    <figure class="sondajes">
+      <canvas id="lienzo" tabindex="0" role="img" aria-label="Vista en 3D de 126 sondajes coloreados según su ley de cobre. Con las flechas izquierda y derecha se gira."></canvas>
+      <p class="ayuda" aria-hidden="true">Arrastra para girar</p>
+    </figure>
+
+    <div class="corte">
+      <p class="lectura" id="lectura" aria-live="polite">126 sondajes con 7.315 leyes de cobre.</p>
+      <div class="curvas"><svg id="curvas" aria-hidden="true"></svg>
+        <input id="ley" type="range" min="0" max="0.9" step="0.01" value="0.2" aria-label="Ley de corte, en porcentaje de cobre">
+        <div class="ejes" aria-hidden="true"><span>0 % Cu</span><span>Ley de corte</span><span>0,9 % Cu</span></div>
+      </div>
+      <p class="fuente">Datos de ejemplo de mi repositorio de <a href="https://github.com/Monokhan/Compositacion-de-sondajes-mineros-en-python">compositación de sondajes</a>, compuestos cada 15 m.</p>
+    </div>
+  </div>
 </header>
 
-<!-- Main -->
-<div id="main">
-    <!-- One -->
-    <section id="one">
-        <header class="major">
-            <h2> El Poder Transformador de los Datos: Innovando en la Minería y Elevando el Comercio a Nuevas Alturas</h2>
-        </header>
-        <p> Saludos, soy Marcelo Reinoso, un profesional con una sólida trayectoria en Ingeniería de Minas y Metalurgia, respaldada por mi experiencia en el análisis de datos. Mi carrera se ha destacado por liderar proyectos diversos en áreas especializadas como topografía, geodesia y exploración geológica, entre otras.
+<main>
+<section id="proyectos" class="proyectos" aria-labelledby="t-proyectos">
+  <div class="ancho encabezado">
+    <h2 id="t-proyectos">Aplicaciones que resuelven un problema de terreno</h2>
+    <p>Cuatro productos completos, desde la captura del dato hasta la pantalla donde alguien decide.</p>
+  </div>
 
-            Mi pasión por la ciencia de datos me ha llevado a desarrollar habilidades avanzadas en herramientas como Python, SQL, Excel, Power BI y Tableau. Estas destrezas me han permitido abordar desafíos complejos y tomar decisiones fundamentadas en datos con éxito.
-            
-            Actualmente, desempeño el rol de Key Account Manager (KAM) en el sector minero de Arenys Industrial Dolezych. Mi enfoque se centra en brindar un servicio excepcional al cliente y supervisar de cerca las operaciones de izaje en faenas mineras para empresas de renombre como Codelco, BHP y Anglo america a traves de sus contratos con Finning y Komatsu.</p>
-        <ul class="actions">
-            <!-- Enlace real a Learn More -->
-           <!---- <li><a href="#" class="button">Learn More</a></li>-->
-        </ul>
-    </section>
-
-    <!-- Two -->
-<section id="two">
-    <h2>Mis Proyectos en Power BI</h2>
-    <div class="raw" style="max-height: 550px; overflow-y: auto;">
-        <article class="col-md-8 work-item">
-            <!-- Cambiamos la clase de col-6 a col-md-6 para que se ajuste en dispositivos medianos y grandes -->
-            <iframe title="Análisis de ventas por países" width="800" height="400" src="https://app.powerbi.com/view?r=eyJrIjoiMTE2MjJiZjAtNzZmOC00OWNjLTk0NzgtODdhZjJjMmFlNWQ5IiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9" frameborder="0" allowFullScreen="true"></iframe>
-            <h3>Analisis de datos con Power BI; Ventas de pinturas por color en el mundo.</h3>
-            <p>Data set Northwind de google, extraida de kaggle.</p>
-        </article>
-        <!-- Repetimos lo mismo para otros artículos -->
-            <iframe title="DashBoard_desempeño_de_ventas_ACME" width="800" height="400" src="https://app.powerbi.com/view?r=eyJrIjoiNDU2OTc4MGItZDQ5OC00NmM0LTgyOGQtNzAwNzc2YzU0MDJmIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9" frameborder="0" allowFullScreen="true"></iframe>
-            <h3>Proyecto desempeño de ventas en Power BI</h3>
-            <p>Curso Udemy Microsoft Power BI con SQL.</p>
-        </article>
-        <!-- Repetimos lo mismo para otros artículos -->
-            <iframe title="Informe_Ventas_Final" width="800" height="400" src="https://app.powerbi.com/view?r=eyJrIjoiZWJkZmI1Y2UtYmQ1My00NGU2LTkyMDYtODQ1ZTlkNmYyOThiIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9" frameborder="0" allowFullScreen="true"></iframe>
-            <h3>Analisis de Ventas desarrollado Power BI con base de datos SQL </h3>
-            <p>Base de datos extraida de kaggle</p>
-
-            <iframe title="Panel Financiero" width="800" height="400" src="https://app.powerbi.com/view?r=eyJrIjoiYzMwNjg3OGItYjAxNy00NDM3LTlkNzAtM2UzYTgxMGRmNmQ5IiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9" frameborder="0" allowFullScreen="true"></iframe>
-            <h3>Panel Financiero desarrollado con Power BI y base de datos SQL</h3>
-            <p>Proyecto de analisis de datos de un restaurante italiano en Santiago entre 2018 y 2022.</p>
-        </article>
+  <article class="veta ruta">
+    <div class="veta-texto">
+      <h3>Gestión de Ruta</h3>
+      <p>Visor operativo para los 220 km de concesión entre Santiago y Talca. Reúne en un mapa los trabajos programados, el tráfico, los incidentes, el clima y los caudales de los ríos.</p>
+      <p>Un pipeline en Python lee el programa de trabajos desde el correo, consulta TomTom, ubica cada incidente en su kilómetro, guarda el histórico y avisa cuando algo grave ocurre en la ruta. No necesita servidor: corre en GitHub Actions.</p>
+      <dl><div><dt>Puntos de tráfico medidos</dt><dd>48</dd></div><div><dt>Ciclo del pipeline</dt><dd>20 min</dd></div></dl>
+      <p class="enlaces"><a href="https://monokhan.github.io/Gestion-de-Ruta/">Abrir el visor</a> <a href="https://github.com/Monokhan/Gestion-de-Ruta">Ver el código</a></p>
     </div>
-<!--
-    <section id="three" class="gallery">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4">
-                    <img src="C:\Users\mizai\OneDrive\Desktop\portafolio web\images\analisis de datos con python modulo 1 .png" alt="image 1">
-                </div>
-                <div class="col-md-4">
-                    <img src="C:\Users\mizai\OneDrive\Desktop\portafolio web\images\20221209_161122.jpg" alt="Imagen 2">
-                </div>
-                <div class="col-md-4">
-                    <img src="C:\Users\mizai\OneDrive\Desktop\portafolio web\images\imagen mineral.jpg" alt="Imagen 3">
-                </div>
-            </div>
-                <div class="row">
-                <div class="col-md-4">
-                    <img src="imagen4.jpg" alt="Imagen 4">
-                </div>
-                <div class="col-md-4">
-                    <img src="imagen5.jpg" alt="Imagen 5">
-                </div>
-                <div class="col-md-4">
-                    <img src="imagen6.jpg" alt="Imagen 6">
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-4">
-                    <img src="C:\Users\mizai\OneDrive\Desktop\portafolio web\images\analisis de datos con python modulo 1 .png" alt="Imagen 7">
-                </div>
-                <div class="col-md-4">
-                    <img src="imagen8.jpg" alt="Imagen 8">
-                </div>
-                <div class="col-md-4">
-                    <img src="imagen9.jpg" alt="Imagen 9">
-                </div>
-            </div>
-        </div>
-    </section>    
--->
-    <!--nuevo 
+    <img src="assets/img/gestion-de-ruta.webp" width="1200" height="750" loading="lazy" alt="Mapa del visor con la ruta, kilómetros, ríos y dos alertas de congestión. Datos de demostración.">
+  </article>
 
-
-
-        </article>
+  <article class="veta mina">
+    <div class="veta-texto">
+      <h3>Gestión Minera</h3>
+      <p>Una mina de cobre pequeña tiene que saber cuánto le pagarán antes de sacar el mineral. Esta aplicación lee la circular mensual de tarifas de ENAMI en PDF y recalcula el proyecto entero: liquidación, flujo de caja y capital necesario.</p>
+      <p>También cubre diseño por subniveles, geomecánica con la Q de Barton, ventilación según el DS 132 y una maqueta 3D del terreno.</p>
+      <dl><div><dt>Módulos</dt><dd>22</dd></div><div><dt>Áreas, del yacimiento a la venta</dt><dd>6</dd></div></dl>
+      <p class="enlaces"><a href="https://monokhan.github.io/Gestion-Minera/">Abrir la aplicación</a> <a href="https://github.com/Monokhan/Gestion-Minera">Ver el código</a></p>
     </div>
-    <ul class="actions">
-        <!-- Enlace real al portafolio completo en GitHub -->
-        <li><a href="https://github.com/Monokhan?tab=repositories" class="button">Full Portfolio</a></li>
-    </ul>
+    <img src="assets/img/gestion-minera.webp" width="1440" height="900" loading="lazy" alt="Calculadora de liquidación con el detalle por tonelada seca y la sensibilidad del valor a la ley de cobre.">
+  </article>
+
+  <article class="veta contratos">
+    <div class="veta-texto">
+      <h3>Sof.ia Contratos</h3>
+      <p>Plataforma para que mandantes y contratistas lleven contratos, estados de pago, garantías y multas en un solo lugar, con alertas antes de cada vencimiento.</p>
+      <p>Cada empresa ve solo lo suyo porque el permiso vive en la base de datos, fila por fila, y no en la pantalla. Incluye portal del contratista, aplicación de terreno sin conexión y auditoría encadenada.</p>
+      <dl><div><dt>Pruebas automáticas</dt><dd>83</dd></div><div><dt>Base de datos</dt><dd>Postgres</dd></div></dl>
+      <p class="enlaces"><a href="https://github.com/Monokhan/Sof.ia-Contratos---Control-de-Contratos">Ver el código</a></p>
+    </div>
+    <img src="assets/img/sofia-contratos.webp" width="1600" height="1000" loading="lazy" alt="Panel de cartera de contratos con avance financiero y alertas prioritarias. Empresa y montos ficticios.">
+  </article>
+
+  <article class="veta importa">
+    <div class="veta-texto">
+      <h3>Importa</h3>
+      <p>Costeo de importaciones para comercios chilenos. Calcula el costo real de cada producto puesto en bodega, proyecta la caja y anticipa el IVA del mes.</p>
+      <p>Resume la salud del negocio en un puntaje de seis dimensiones y dice cuál es la acción prioritaria del día. Hecho con Python, Streamlit, SQLite y Plotly.</p>
+      <dl><div><dt>Dimensiones evaluadas</dt><dd>6</dd></div><div><dt>Puntaje</dt><dd>0 a 100</dd></div></dl>
+      <p class="enlaces"><a href="https://github.com/Monokhan/Importa">Ver el código</a></p>
+    </div>
+    <img src="assets/img/importa.webp" width="1000" height="640" loading="lazy" alt="Pantalla de salud de la empresa con un puntaje de 83 sobre 100 y sus seis dimensiones.">
+  </article>
 </section>
 
-    <!-- Three -->
-    <section id="three">
-        <h2>Contactemos</h2>
-        <p>Te interesa mi perfil? . tienes un proyecto?, hablemos al respecto.</p>
-        <div class="row">
-            <div class="col-md-8">
-                <form method="post" action="#">
-                    <div class="row gtr-uniform gtr-50">
-                        <div class="col-6 col-12-xsmall"><input type="text" name="Nombre" id="Nombre" placeholder="Nombre" /></div>
-                        <div class="col-6 col-12-xsmall"><input type="email" name="email" id="email" placeholder="Email" /></div>
-                        <div class="col-12"><textarea name="Message" id="message" placeholder="Mensaje" rows="4"></textarea></div>
-                    </div>
-                </form>
-                <ul class="actions">
-                    <li><input href="mailto:mizaias21@gmail.com" type="submit" value="Enviar mensaje" /></li>
-                </ul>
-            </div>
-            <div class="col-md-4">
-                <ul class="labeled-icons">
-                    <li>
-                        <h3 class="icon solid fa-home"><span class="label">Address</span></h3>
-                        Alto del Carmen, Atacama<br />
-                        Chile
-                        
-                    </li>
-                    <!-- Repetimos lo mismo para otros íconos -->
-                </ul>
-                <ul class="labeled-icons">
-                    <li>
-                        <h3 class="icon solid fa-home"><span class="label">Address</span></h3>
-                        Las Condes, Santiago<br />
-                        Chile
-                        
-                    </li>
-                    <!-- Repetimos lo mismo para otros íconos -->
-                </ul>
-            </div>
-        </div>
-    </section>
-</div>
+<section id="analisis" class="ancho analisis" aria-labelledby="t-analisis">
+  <div class="encabezado">
+    <h2 id="t-analisis">Análisis y modelos</h2>
+    <p>Cada uno está publicado con su código, sus supuestos y su resultado.</p>
+  </div>
+  <table>
+    <thead><tr><th scope="col">Pregunta</th><th scope="col">Método</th><th scope="col">Resultado</th></tr></thead>
+    <tbody id="filas">
+      <tr><th scope="row"><a href="https://github.com/Monokhan/Analisis-de-transporte-logistico-con-Python">¿Qué fábricas y centros abrir para abastecer 16 ciudades?</a></th><td>Optimización entera mixta con Gurobi, en dos niveles</td><td>Costo mínimo de $1.070.940 con 2 fábricas y 8 centros</td></tr>
+      <tr><th scope="row"><a href="https://github.com/Monokhan/Analisis-de-proyectos-mineros-en-Chile">¿Cuánto demora un permiso ambiental en Chile?</a></th><td>Análisis exploratorio y geoespacial de 26.953 proyectos</td><td>364 días en promedio un estudio (EIA) y 183 una declaración (DIA)</td></tr>
+      <tr><th scope="row"><a href="https://github.com/Monokhan/Analisis-de-desempe-o-de-rendimiento-de-equipos-de-Carguio-y-Transporte-en-mineria.">¿Qué frena el ciclo de palas y camiones mineros?</a></th><td>Series de tiempo, ARIMA y regresión lineal</td><td>Ranking de equipos y factores críticos del ciclo</td></tr>
+      <tr><th scope="row"><a href="https://github.com/Monokhan/Compositacion-de-sondajes-mineros-en-python">¿Dónde está el cobre?</a></th><td>Unión de collares, desviación y leyes; compositación</td><td>Distribución de la ley en planta, profundidad y 3D</td></tr>
+      <tr><th scope="row"><a href="https://github.com/Monokhan/Predictor-de-precios-de-automoviles">¿Cuánto vale un auto según sus características?</a></th><td>Regresión simple, múltiple y polinomial</td><td>La múltiple ajusta mejor: R² de 0,81 en los datos de entrenamiento</td></tr>
+      <tr><th scope="row"><a href="https://github.com/Monokhan/Malla-de-tronadura-Cielo-Abierto-en-python">¿Cómo perforar un banco de 80 × 30 m?</a></th><td>Pearse-Borquez y taco crítico de Chiappetta</td><td>Malla de 7 × 7 m con 60 pozos y 804 m perforados</td></tr>
+      <tr><th scope="row"><a href="https://github.com/Monokhan/Estabilidad-de-Talud-aplicacion-del-metodo-de-Fellenius">¿Es estable este talud?</a></th><td>Método de Fellenius con 15 dovelas</td><td>Factor de seguridad de 1,34</td></tr>
+      <tr><th scope="row"><a href="https://github.com/Monokhan/Extractor-de-datos-PDF-a-Excel-infomes-de-inspeccion-Doland">¿Cómo dejar de copiar informes a mano?</a></th><td>Extracción de texto con pdfplumber</td><td>12 campos por informe, de PDF a Excel</td></tr>
+      <tr><th scope="row"><a href="https://github.com/Monokhan/Analisis-de-ventas-con-SQL-y-Tableau">¿Qué clientes sostienen las ventas?</a></th><td>SQL Server, funciones de ventana y Tableau</td><td>16 consultas de negocio y un tablero</td></tr>
+    </tbody>
+  </table>
 
-<footer id="footer">
-    <div class="inner">
-        <ul class="icons">
-            <li><a href="https://www.kaggle.com/marceloizaias" class="icon brands fa-kaggle"><span class="label">kaggle</span></a></li>
-            <li><a href="https://github.com/Monokhan" class="icon brands fa-github"><span class="label">Github</span></a></li>
-            <li><a href="https://www.linkedin.com/in/marcelo-reinoso/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-            <li><a href="mailto:mizaias21@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-        </ul>
-        <ul class="icons">
-            <li>&copy; Marcelo Reinoso</li><li>Design: <a href="https://github.com/Monokhan">MonoKhan</a></li>
-        </ul>
+  <div class="tablero">
+    <a href="https://app.powerbi.com/view?r=eyJrIjoiYzMwNjg3OGItYjAxNy00NDM3LTlkNzAtM2UzYTgxMGRmNmQ5IiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9"><img src="assets/img/bi-panel-financiero.webp" width="1032" height="580" loading="lazy" alt="Tablero financiero en Power BI con ventas por mes, trimestre, colaborador y categoría."></a>
+    <div>
+      <h3>Tableros en Power BI</h3>
+      <p>Se abren en el navegador y se pueden filtrar.</p>
+      <ul>
+        <li><a href="https://app.powerbi.com/view?r=eyJrIjoiYzMwNjg3OGItYjAxNy00NDM3LTlkNzAtM2UzYTgxMGRmNmQ5IiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9">Panel financiero de un restaurante, 2018 a 2022</a></li>
+        <li><a href="https://app.powerbi.com/view?r=eyJrIjoiZWJkZmI1Y2UtYmQ1My00NGU2LTkyMDYtODQ1ZTlkNmYyOThiIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9">Informe de ventas desde una base SQL</a></li>
+        <li><a href="https://app.powerbi.com/view?r=eyJrIjoiNDU2OTc4MGItZDQ5OC00NmM0LTgyOGQtNzAwNzc2YzU0MDJmIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9">Desempeño de ventas por país</a></li>
+      </ul>
     </div>
+  </div>
+</section>
+
+<section class="taller" aria-labelledby="t-taller">
+  <div class="ancho">
+    <h2 id="t-taller">En el taller</h2>
+    <ul>
+      <li><h3>Motor de cierres de pista</h3><p>Reglas que eligen el esquema de señalización según kilómetro, pista, curva y duración del trabajo. Propone; siempre autoriza una persona.</p><p class="estado">En desarrollo</p></li>
+      <li><h3>Inspección solar con dron</h3><p>Imágenes térmicas y multiespectrales cruzadas con la producción, para encontrar los paneles que rinden menos.</p><p class="estado">En desarrollo</p></li>
+      <li><h3>Detección de baches en marcha</h3><p>Registro del daño, su ubicación y sus dimensiones desde un celular, sin detener el vehículo.</p><p class="estado">En diseño</p></li>
+      <li><h3>Escáner LiDAR portátil</h3><p>Barrido 3D de hasta 100 m que cabe en una mochila, con ESP32 y Python.</p><p class="estado">En diseño</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="trayectoria" class="ancho trayectoria" aria-labelledby="t-trayectoria">
+  <div class="encabezado">
+    <h2 id="t-trayectoria">Veinte años de estratos</h2>
+    <p>Se lee como un sondaje: arriba lo más reciente, abajo lo más antiguo.</p>
+  </div>
+  <div class="tray-cuerpo">
+  <ol class="columna">
+    <li class="e-ripio"><time>2026 a hoy</time><i></i><div><h3>Fundador, Sof.ia</h3><p>Soluciones con inteligencia artificial para empresas chilenas: control de contratos y automatización de procesos.</p></div></li>
+    <li class="e-asfalto"><time>2025 a hoy</time><i></i><div><h3>Ingeniero de Gestión de Ruta, Ruta del Maipo</h3><p>Administración de contratos y control de gestión en una concesión vial. Pipelines ETL, tableros en Power BI y aplicaciones en Power Apps y SharePoint.</p></div></li>
+    <li class="e-arenisca"><time>2023 a 2025</time><i></i><div><h3>Key Account Manager Minería, Arenys Industrial</h3><p>Izaje de alto tonelaje para faenas de Codelco, BHP y Collahuasi. Asesoría técnica en seguridad y seguimiento de indicadores en Power BI.</p></div></li>
+    <li class="e-caliza"><time>2021 a 2023</time><i></i><div><h3>Jefe de turno y cofundador, Minera Martina</h3><p>Planificación y operación subterránea en turnos 7×7. La productividad del turno de noche subió 18 %, sin incidentes. Plan de explotación y cierre aprobado.</p></div></li>
+    <li class="e-lutita"><time>2019 a 2020</time><i></i><div><h3>Analista químico y SIG, INIA</h3><p>Análisis de suelos y relaves, y procesamiento de imágenes multiespectrales.</p></div></li>
+    <li class="e-toba"><time>2017 a 2018</time><i></i><div><h3>Asistente de proyectos, TopGeo Chile</h3><p>Levantamientos topográficos, modelos 3D y nubes de puntos.</p></div></li>
+    <li class="e-granito"><time>2016 a 2017</time><i></i><div><h3>Muestrero y analista químico, Laboratorio San Lorenzo</h3><p>Preparación de muestras y análisis de cobre y hierro.</p></div></li>
+    <li class="e-cobre"><time>Desde 2005</time><i></i><div><h3>Minero, minas Two Mayli y La Suerte</h3><p>Perforación, fortificación y evaluación del yacimiento. Aquí empezó todo.</p></div></li>
+  </ol>
+
+  <aside class="formacion">
+    <img src="assets/img/marcelo-reinoso.webp" width="313" height="367" loading="lazy" alt="Marcelo Reinoso con su trabajo de título de la Universidad de Atacama.">
+    <h3>Formación</h3>
+    <ul>
+      <li>Magíster en Ciencia de Datos <span>En curso</span></li>
+      <li>Diplomado en Big Data y Machine Learning <span>Pontificia Universidad Católica de Chile</span></li>
+      <li>Ingeniería de Ejecución en Minas <span>Universidad de Atacama, 2022</span></li>
+      <li>Técnico Universitario en Metalurgia <span>Universidad de Atacama, 2019</span></li>
+    </ul>
+    <h3>Certificaciones</h3>
+    <p>IBM Data Science Professional, Google Data Analytics, SCRUM Fundamentals y Six Sigma White Belt.</p>
+  </aside>
+  </div>
+
+  <dl class="herramientas">
+    <div><dt>Modelar</dt><dd>Python, pandas, scikit-learn, statsmodels, Gurobi, R</dd></div>
+    <div><dt>Mover datos</dt><dd>SQL, Postgres, SQLite, Databricks, Docker, n8n, GitHub Actions</dd></div>
+    <div><dt>Mostrar</dt><dd>Power BI, Tableau, Plotly, Streamlit, JavaScript, Power Apps</dd></div>
+    <div><dt>Entender el terreno</dt><dd>QGIS, Vulcan, Deswik, MinePlan, AutoCAD Civil 3D</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer id="contacto" class="contacto">
+  <div class="ancho">
+    <h2>¿Tienes datos que nadie ha explorado?</h2>
+    <p>Hablemos de un cargo en ciencia de datos o de un proyecto para tu empresa. Vivo en Santiago y conozco la faena.</p>
+    <p><a class="correo" href="mailto:mizaias21@gmail.com">mizaias21@gmail.com</a></p>
+    <p class="redes"><a href="https://www.linkedin.com/in/marcelo-reinoso/">LinkedIn</a> <a href="https://github.com/Monokhan">GitHub</a> <a href="https://www.kaggle.com/marceloizaias">Kaggle</a></p>
+  </div>
 </footer>
-
-<!-- Scripts -->
-<script src="assets/js/jquery.min.js"></script>
-<script src="assets/js/jquery.poptrox.min.js"></script>
-<script src="assets/js/browser.min.js"></script>
-<script src="assets/js/breakpoints.min.js"></script>
-<script src="assets/js/util.js"></script>
-<script src="assets/js/main.js"></script>
-
+<script src="assets/js/sondajes-datos.js"></script>
+<script src="assets/js/sondajes.js"></script>
 </body>
 </html>
